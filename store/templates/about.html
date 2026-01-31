@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+{% load cart %}
+{% load static %}
+{% load custom_filter %}
+
+
+    
+    <!-- Page Header Start -->
+    <div class="container-fluid bg-dark bg-img p-5 mb-5">
+        <div class="row">
+            <div class="col-12 text-center">
+                <h1 class="display-4 text-uppercase text-white">About Us</h1>
+                
+            </div>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+
+    <!-- About Start -->
+    <div class="container-fluid pt-5">
+        <div class="container">
+            <div class="section-title position-relative text-center mx-auto mb-5 pb-3" style="max-width: 600px;">
+                <h2 class="text-primary font-secondary">About Us</h2>
+                <h1 class="display-4 text-uppercase">Welcome to Backed Artifacts!</h1>
+                <hr>
+                <h3 class="">Let's craft your sweet story</h3>
+                  
+            </div>
+            <div class="row gx-5">
+                <div class="col-lg-5 mb-5 mb-lg-0" style="min-height: 400px;">
+                    <div class="position-relative h-100">
+                        <img class="position-absolute w-100 h-100" src="{% static './img/about.jpg'%}" style="object-fit: cover;">
+                    </div>
+                </div>
+                <div class="col-lg-6 pb-5">
+                    <h4 class="mb-4">Craving a taste of art? Backed Artifacts: Handcrafted cakes that turn celebrations into masterpieces.</h4>
+                    <p class="mb-5">Step into a world where cake becomes art.  We transform celebrations into masterpieces with handcrafted cakes, designed to tantalize your taste buds and impress your guests.</p>
+                    <div class="row g-5">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center justify-content-center bg-primary border-inner mb-4" style="width: 90px; height: 90px;">
+                                <i class="fa fa-heartbeat fa-2x text-white"></i>
+                            </div>
+                            <h4 class="text-uppercase">Healthy</h4>
+                            <p class="mb-0">Celebrate Health and Taste - Our Cakes at Backed Artifacts are Crafted with Fresh, Wholesome Ingredients for a Guilt-Free Indulgence!</p>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center justify-content-center bg-primary border-inner mb-4" style="width: 90px; height: 90px;">
+                                <i class="fa fa-award fa-2x text-white"></i>
+                            </div>
+                            <h4 class="text-uppercase">Award Winning</h4>
+                            <p class="mb-0">Experience Excellence: Backed Artifacts, Where Award-Winning Taste Meets Unmatched Quality, Delighting Palates One Bite at a Time!"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    <!-- About End -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+   
+       
+
+
+    
+
+
+
+
+
+    {% endblock %}
